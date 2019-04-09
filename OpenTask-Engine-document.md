@@ -13,3 +13,8 @@ tar -C /usr/local -xzf go$VERSION.$OS-$ARCH.tar.gz
 # /etc/profile
 export PATH=$PATH:/usr/local/go/bin
 ```
+```shell
+# ~/.bash_profile
+export GOPATH=$HOME/go
+export PATH=$PATH:$GOPATH/bin
+```
